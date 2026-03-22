@@ -45,8 +45,8 @@ describe('S1135', () => {
         },
         {
           code: `
-        /* eslint-disable-next-line sonarjs/todo-tag */
-        // TODO whatever
+        /* eslint-disable: TODO this comment should be ignored */
+        var x = 1;
         `,
         },
       ],
